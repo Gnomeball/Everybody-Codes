@@ -1,11 +1,11 @@
 # Problem inputs
-*.txt
-*.json
+**/data/
 
 # Compiled stuff
 */target
 
 # Misc
 *.pytest_cache/
+.vscode/
 misc/
 *.DS_Store

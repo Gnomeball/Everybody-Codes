@@ -43,13 +43,13 @@ assert sum(map(score, TEST_INPUTS[2].split())) == 30
 
 # And go!
 
-with open("./data/day01-a.txt") as file:
+with open("./data/part-a.txt") as file:
     print("Part one =", sum(map(score, [ _ for _ in file.read() ])))
 
-with open("./data/day01-b.txt") as file:
+with open("./data/part-b.txt") as file:
     text = file.read()
     print("Part two =", sum(map(score, [ text[i:i+2] for i in range(0, len(text) - 1, 2) ])))
 
-with open("./data/day01-c.txt") as file:
+with open("./data/part-c.txt") as file:
     text = file.read()
     print("Part three =", sum(map(score, [ text[i:i+3] for i in range(0, len(text) - 2, 3) ])))
