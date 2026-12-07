@@ -9,3 +9,6 @@
 .vscode/
 misc/
 *.DS_Store
+
+# test files
+/**/*test*
